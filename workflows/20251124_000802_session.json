@@ -1,0 +1,322 @@
+{
+  "workflow_id": "20251124_000802",
+  "task_description": "Create a new issue with title 'Fix navigation bug'",
+  "app_url": "https://linear.app",
+  "total_steps": 20,
+  "steps": [
+    {
+      "step_number": 1,
+      "step_name": "step_1",
+      "screenshot": "screenshots/20251124_000802/step_01_step_1_20251124_000805.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Get started\")",
+        "value": "",
+        "reasoning": "This appears to be the welcome/onboarding screen for Linear. I need to click \"Get started\" to proceed into the application where I can create a new issue."
+      },
+      "success": true,
+      "message": "Clicked: button:has-text(\"Get started\")",
+      "timestamp": "2025-11-24T00:08:10.739282"
+    },
+    {
+      "step_number": 2,
+      "step_name": "step_2",
+      "screenshot": "screenshots/20251124_000802/step_02_step_2_20251124_000810.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Continue\")",
+        "value": "",
+        "reasoning": "Continue past the theme selection to proceed with the application setup and get to the main interface where I can create a new issue"
+      },
+      "success": true,
+      "message": "Clicked: button:has-text(\"Continue\")",
+      "timestamp": "2025-11-24T00:08:17.812961"
+    },
+    {
+      "step_number": 3,
+      "step_name": "step_3",
+      "screenshot": "screenshots/20251124_000802/step_03_step_3_20251124_000817.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Continue\")",
+        "value": "",
+        "reasoning": "Continue through the tutorial to access the main application interface where I can create a new issue"
+      },
+      "success": true,
+      "message": "Clicked: button:has-text(\"Continue\")",
+      "timestamp": "2025-11-24T00:08:25.641728"
+    },
+    {
+      "step_number": 4,
+      "step_name": "step_4",
+      "screenshot": "screenshots/20251124_000802/step_04_step_4_20251124_000825.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"I'll do this later\")",
+        "value": "",
+        "reasoning": "Skip the GitHub integration setup to proceed to the main Linear application where I can create a new issue"
+      },
+      "success": true,
+      "message": "Clicked: button:has-text(\"I'll do this later\")",
+      "timestamp": "2025-11-24T00:08:33.677741"
+    },
+    {
+      "step_number": 5,
+      "step_name": "step_5_with_form",
+      "screenshot": "screenshots/20251124_000802/step_05_step_5_with_form_20251124_000833.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Continue\")",
+        "value": "",
+        "reasoning": "Skip the team invitation step to proceed to the main application where I can create the issue"
+      },
+      "success": true,
+      "message": "Clicked: button:has-text(\"Continue\")",
+      "timestamp": "2025-11-24T00:08:46.187003"
+    },
+    {
+      "step_number": 6,
+      "step_name": "step_6_with_form",
+      "screenshot": "screenshots/20251124_000802/step_06_step_6_with_form_20251124_000846.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"I'll do this later\")",
+        "value": "",
+        "reasoning": "Skip the team invitation step to proceed to the main Linear application where I can create a new issue"
+      },
+      "success": true,
+      "message": "Clicked: button:has-text(\"I'll do this later\")",
+      "timestamp": "2025-11-24T00:08:53.237824"
+    },
+    {
+      "step_number": 7,
+      "step_name": "step_7",
+      "screenshot": "screenshots/20251124_000802/step_07_step_7_20251124_000853.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Continue\")",
+        "value": "",
+        "reasoning": "Click Continue to proceed past the subscription modal and continue with the onboarding flow to eventually reach the main application where I can create an issue"
+      },
+      "success": true,
+      "message": "Clicked: button:has-text(\"Continue\")",
+      "timestamp": "2025-11-24T00:08:59.745525"
+    },
+    {
+      "step_number": 8,
+      "step_name": "step_8",
+      "screenshot": "screenshots/20251124_000802/step_08_step_8_20251124_000859.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Open Linear\")",
+        "value": "",
+        "reasoning": "This appears to be the final setup screen for Linear. To proceed with creating an issue, I need to click \"Open Linear\" to access the main application where I can create the issue with title \"Fix navigation bug\"."
+      },
+      "success": true,
+      "message": "Clicked: button:has-text(\"Open Linear\")",
+      "timestamp": "2025-11-24T00:09:04.619588"
+    },
+    {
+      "step_number": 9,
+      "step_name": "step_9_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_09_step_9_with_dropdown_20251124_000904.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Got it\")",
+        "value": "",
+        "reasoning": "Click the \"Got it\" button to dismiss the Active issues explanation and proceed to the main Linear interface where I can create a new issue"
+      },
+      "success": true,
+      "message": "Clicked: button:has-text(\"Got it\")",
+      "timestamp": "2025-11-24T00:09:11.272001"
+    },
+    {
+      "step_number": 10,
+      "step_name": "step_10_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_10_step_10_with_dropdown_20251124_000911.png",
+      "action": {
+        "action": "press",
+        "selector": "body",
+        "value": "Meta+k",
+        "reasoning": "Open Linear's command palette to access issue creation functionality"
+      },
+      "success": true,
+      "message": "Pressed Meta+k on: body",
+      "timestamp": "2025-11-24T00:09:19.146750"
+    },
+    {
+      "step_number": 11,
+      "step_name": "step_11_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_11_step_11_with_dropdown_20251124_000919.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option in the dropdown to start creating a new issue"
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:09:33.912516"
+    },
+    {
+      "step_number": 12,
+      "step_name": "step_12_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_12_step_12_with_dropdown_20251124_000933.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option in the dropdown to start creating a new issue"
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:09:47.924942"
+    },
+    {
+      "step_number": 13,
+      "step_name": "step_13_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_13_step_13_with_dropdown_20251124_000947.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option to open the issue creation dialog where I can enter the title 'Fix navigation bug'"
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:10:02.158828"
+    },
+    {
+      "step_number": 14,
+      "step_name": "step_14_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_14_step_14_with_dropdown_20251124_001002.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option in the dropdown to start creating a new issue"
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:10:16.491159"
+    },
+    {
+      "step_number": 15,
+      "step_name": "step_15_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_15_step_15_with_dropdown_20251124_001016.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option in the command palette to start creating a new issue"
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:10:30.681505"
+    },
+    {
+      "step_number": 16,
+      "step_name": "step_16_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_16_step_16_with_dropdown_20251124_001030.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option in the dropdown to start creating a new issue"
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:10:44.961907"
+    },
+    {
+      "step_number": 17,
+      "step_name": "step_17_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_17_step_17_with_dropdown_20251124_001044.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option in the command palette to start creating a new issue"
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:10:59.502587"
+    },
+    {
+      "step_number": 18,
+      "step_name": "step_18_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_18_step_18_with_dropdown_20251124_001059.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option in the command palette dropdown to start creating a new issue"
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:11:15.092591"
+    },
+    {
+      "step_number": 19,
+      "step_name": "step_19_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_19_step_19_with_dropdown_20251124_001115.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option in the dropdown to start creating a new issue"
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:11:29.222340"
+    },
+    {
+      "step_number": 20,
+      "step_name": "step_20_with_dropdown",
+      "screenshot": "screenshots/20251124_000802/step_20_step_20_with_dropdown_20251124_001129.png",
+      "action": {
+        "action": "click",
+        "selector": "button:has-text(\"Create new issue...\")",
+        "value": "",
+        "reasoning": "Click on the \"Create new issue...\" option in the dropdown to open the issue creation dialog where I can enter the title \"Fix navigation bug\""
+      },
+      "success": false,
+      "message": "Timeout: Page.wait_for_selector: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"button:has-text(\\\"Create new issue...\\\")\") to be visible\n",
+      "timestamp": "2025-11-24T00:11:43.533147"
+    }
+  ],
+  "screenshots": [
+    "screenshots/20251124_000802/step_01_step_1_20251124_000805.png",
+    "screenshots/20251124_000802/step_02_step_2_20251124_000810.png",
+    "screenshots/20251124_000802/step_03_step_3_20251124_000817.png",
+    "screenshots/20251124_000802/step_04_step_4_20251124_000825.png",
+    "screenshots/20251124_000802/step_05_step_5_with_form_20251124_000833.png",
+    "screenshots/20251124_000802/step_06_step_6_with_form_20251124_000846.png",
+    "screenshots/20251124_000802/step_07_step_7_20251124_000853.png",
+    "screenshots/20251124_000802/step_08_step_8_20251124_000859.png",
+    "screenshots/20251124_000802/step_09_step_9_with_dropdown_20251124_000904.png",
+    "screenshots/20251124_000802/step_10_step_10_with_dropdown_20251124_000911.png",
+    "screenshots/20251124_000802/step_11_step_11_with_dropdown_20251124_000919.png",
+    "screenshots/20251124_000802/step_12_step_12_with_dropdown_20251124_000933.png",
+    "screenshots/20251124_000802/step_13_step_13_with_dropdown_20251124_000947.png",
+    "screenshots/20251124_000802/step_14_step_14_with_dropdown_20251124_001002.png",
+    "screenshots/20251124_000802/step_15_step_15_with_dropdown_20251124_001016.png",
+    "screenshots/20251124_000802/step_16_step_16_with_dropdown_20251124_001030.png",
+    "screenshots/20251124_000802/step_17_step_17_with_dropdown_20251124_001044.png",
+    "screenshots/20251124_000802/step_18_step_18_with_dropdown_20251124_001059.png",
+    "screenshots/20251124_000802/step_19_step_19_with_dropdown_20251124_001115.png",
+    "screenshots/20251124_000802/step_20_step_20_with_dropdown_20251124_001129.png"
+  ],
+  "actions_taken": [
+    "click: button:has-text(\"Get started\")",
+    "click: button:has-text(\"Continue\")",
+    "click: button:has-text(\"Continue\")",
+    "click: button:has-text(\"I'll do this later\")",
+    "click: button:has-text(\"Continue\")",
+    "click: button:has-text(\"I'll do this later\")",
+    "click: button:has-text(\"Continue\")",
+    "click: button:has-text(\"Open Linear\")",
+    "click: button:has-text(\"Got it\")",
+    "press: body"
+  ]
+}

@@ -1,0 +1,7 @@
+__pycaache__/
+*.pyc
+.env
+.vscode/
+browser_data/*
+browser_data_notion/*
+browser_data_linear/*
